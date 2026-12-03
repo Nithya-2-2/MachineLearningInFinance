@@ -9,4 +9,4 @@
 - Keep 2 separate dataset - or dataframe - One with the individual data and another which has the weights of tension, then you do the check with the initial and the new sliding window dataframe and then do the prediction
 - Save the best model with additional parameters
 - Early stopping to store the best model.
-- 
+- project mae, mse, recall, precision, f1 score etc
