@@ -10,3 +10,4 @@
 - Save the best model with additional parameters
 - Early stopping to store the best model.
 - project mae, mse, recall, precision, f1 score etc
+-- Classification problem --> First High Bid Low Bid then ->> Buy or Wait prediction
