@@ -1,2 +1,12 @@
 - For the coursework use 50 to 100 epochs
 - patience around 15
+- Add weights
+- Add additional sliding window for each tension
+- use more visualization
+- Do prediction for the next 1 to 2 hours on 5 minute sliding window
+- Use Volume indicator, any accelator and williams [In a financial machine learning model, "Williams" usually refers to Williams %R (Williams Percent Range), a momentum technical indicator created by Larry Williams that feeds price-momentum signals into the model as an input feature]
+- show 10 candle tick
+- Keep 2 separate dataset - or dataframe - One with the individual data and another which has the weights of tension, then you do the check with the initial and the new sliding window dataframe and then do the prediction
+- Save the best model with additional parameters
+- Early stopping to store the best model.
+- 
