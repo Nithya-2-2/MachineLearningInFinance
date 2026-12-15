@@ -1,0 +1,125 @@
+{
+  "best_model": "CNN-BiLSTM-MHA",
+  "dataset": "Initial",
+  "model_file": "best_model_brent.keras",
+  "created": "2026-12-15T00:57:17.049006",
+  "instrument": "Brent crude oil, Dukascopy, 5-minute candles",
+  "window_candles": 50,
+  "horizons_candles": {
+    "1h": 12,
+    "2h": 24
+  },
+  "output_order": [
+    "up_1h",
+    "down_1h",
+    "up_2h",
+    "down_2h"
+  ],
+  "take_profit_usd": {
+    "1h": 0.5,
+    "2h": 0.74
+  },
+  "decision_rule": "BUY if predicted up >= tau and predicted up > predicted down, otherwise WAIT",
+  "tau_usd": {
+    "1h": 0.7,
+    "2h": 1.036
+  },
+  "feature_names": [
+    "ret_1",
+    "ret_6",
+    "ret_12",
+    "range_hl",
+    "body",
+    "upper_wick",
+    "lower_wick",
+    "log_volume",
+    "vol_imbalance",
+    "vol_rel_48",
+    "obv_z",
+    "vol_osc",
+    "rsi_14",
+    "ema12_ratio",
+    "ema48_ratio",
+    "macd_hist",
+    "williams_r",
+    "ao",
+    "ac",
+    "atr_14",
+    "boll_width",
+    "vol_12",
+    "vol_48",
+    "hour_sin",
+    "hour_cos",
+    "dow_sin",
+    "dow_cos",
+    "New_day",
+    "New_week"
+  ],
+  "rows_used": 30000,
+  "period_used": [
+    "2026-06-16 00:10:00+00:00",
+    "2026-11-30 19:50:00+00:00"
+  ],
+  "max_epochs": 100,
+  "early_stopping_patience": 15,
+  "epochs_run": 16,
+  "lstm_tuner_hyperparameters": {
+    "units": 128,
+    "dropout": 0.1,
+    "units_2": 64,
+    "learning_rate": 0.01
+  },
+  "validation_standardised_mse": 0.7984038594775259,
+  "test_regression_metrics": {
+    "High_Bid 1h": {
+      "MAE": 0.28224,
+      "MSE": 0.13732,
+      "RMSE": 0.37057,
+      "R2": -0.02025
+    },
+    "Low_Bid 1h": {
+      "MAE": 0.31918,
+      "MSE": 0.3162,
+      "RMSE": 0.56231,
+      "R2": -0.05542
+    },
+    "High_Bid 2h": {
+      "MAE": 0.40315,
+      "MSE": 0.24713,
+      "RMSE": 0.49713,
+      "R2": -0.10817
+    },
+    "Low_Bid 2h": {
+      "MAE": 0.4702,
+      "MSE": 0.63712,
+      "RMSE": 0.7982,
+      "R2": -0.05583
+    }
+  },
+  "test_classification_metrics": {
+    "1h": {
+      "Tau": 0.7,
+      "Accuracy": 0.69199,
+      "Precision": 0.4009,
+      "Recall": 0.04942,
+      "F1": 0.08799,
+      "AUC": 0.61005,
+      "Trades": 222,
+      "Win_rate": 0.57207,
+      "Sharpe_ann": 0.23227,
+      "Sortino_ann": 0.28944
+    },
+    "2h": {
+      "Tau": 1.036,
+      "Accuracy": 0.69282,
+      "Precision": 0.30547,
+      "Recall": 0.05526,
+      "F1": 0.0936,
+      "AUC": 0.60451,
+      "Trades": 311,
+      "Win_rate": 0.48875,
+      "Sharpe_ann": -6.44671,
+      "Sortino_ann": -7.71749
+    }
+  }
+}
